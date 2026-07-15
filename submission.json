@@ -1,0 +1,4 @@
+{
+  "project": "automl-platform",
+  "description": "Containerized AutoML platform with FastAPI, Celery, Redis, MLflow, and deployment package generation"
+}

@@ -1,0 +1,11 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.20
+pydantic==2.10.6
+celery==5.4.0
+redis==5.0.8
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.4.0
+mlflow==2.20.4
+matplotlib==3.7.0
